@@ -16,6 +16,8 @@ In a fictional trial, the agent suggested using the fold as a mouth. Draw a crea
 
 **Already have a personal skill?** [Compare them and try a few fictional cases](INTEGRATING.md) before replacing anything.
 
+**Working across organizations?** Use separate workspaces with access limited to the right files, skills and memories. In one fictional test an agent opened both organizations’ files while asking which one applied. Personal is guidance for the agent. It cannot enforce isolation.
+
 Ask the agent to **use the personal skill**. If you want it as a starting point for new conversations, you can add this line to your own standing instructions where supported.
 
 > Start with the personal skill when available. Use the company skill for the organization I’m working with and introduce other skills when they would help me.

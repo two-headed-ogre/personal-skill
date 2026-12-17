@@ -14,6 +14,12 @@ If you already have a personal skill, keep its working parts. Start by trying on
 - **Handle a change in expectations.** If you adopt the optional [guide to sharing gains](skills/personal/references/sharing-gains.md), keep its relative link working. With a single-file skill, preserve the core questions in [Personal](skills/personal/SKILL.md). Label proposed arrangements clearly.
 - **Keep the source traceable.** Record the upstream revision alongside any adapted material, include the [MIT notice](LICENSE) and make it easy to review or undo the change. Leave private examples and local policy out of public contributions.
 
+## Check what the host makes available
+
+If a person works with several organizations, configure each workspace to expose only the approved company's materials. Check files, tools, connected accounts and memory separately. Prefer a neutral starting workspace for choosing an organization. A prompt asking a model to pick the right folder cannot make a shared folder private.
+
+In a fictional rehearsal an agent read both company files, then said it had checked neither policy. Check actual tool activity where available. For a stronger test, give each fictional organization a different harmless phrase in a file that the other workspace should be unable to open. In an authorized test environment, verify that the host denies the unrelated read. An answer that omits the phrase alone proves little.
+
 ## Rehearse with fictional data
 
 Use a clean test account or an isolated set of sample files. No real messages or personnel records are needed. The names below are invented. Substitute your available test skills.
