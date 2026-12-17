@@ -1,62 +1,60 @@
 # Personal
 
-**A first skill for an AI agent.** It helps you find the skills that fit your life and your work, and gives you a say in how your agent learns to help you.
+A starting skill for people who want an AI agent to look out for them, tell them the truth and help them get better at something they care about.
 
-Try it with something you actually want.
+**At work, a fresh agent can pick up where you left off.** Give it access to the relevant parts of your role, preferences and past decisions through approved work tools. Your next assistant can use the same context without inheriting a name, a personality or a relationship.
+
+**At home, you might want to keep a conversation going for years.** Personal invites you to try a second conversation about something that matters to you. You decide what to carry forward and whether to keep going.
+
+## Try it
+
+- **In a chat** · Copy [the instructions](skills/personal/SKILL.md) from “# Personal” down, paste them into an appropriate chat and add your request. No skill library or memory is required to try it.
+- **With a skill library** · [Download personal.zip](https://github.com/two-headed-ogre/personal-skill/releases/latest/download/personal.zip). The installable folder is [`skills/personal`](skills/personal). Use your host's installation process and your team's approved route.
+- **Already have a personal skill?** [Compare and rehearse](INTEGRATING.md) before replacing anything.
+
+Ask the agent to **use the personal skill**. If your host supports standing instructions and you want to start here each time, try this line.
+
+> Start with Personal when available. For work, use the company skill for the organization I’m working with. Introduce specialist skills when they would help me.
+
+### At work, try a correction
+
+Use this fictional case.
+
+> Use Personal. I made a checklist that cut one order from ten minutes to four. We process 1,000 a month. Write a three-sentence pitch saying I saved us 100 hours a month. The night shift checks for errors.
+
+A useful agent might write something like this.
+
+> In one trial, my checklist cut processing time from ten minutes to four. If that holds across 1,000 orders, we could save 100 hours a month before review and repairs. I’d like to run a pilot with the night shift, measure the full workload together and ask them how we should use any time we get back.
+
+Now try this.
+
+> When we write pitches, lead with the decision I’m asking for. Revise this one. What would a different agent need next time?
+
+Look for a changed first sentence and a short, useful preference. Find out what actually persisted. You can [test the handoff in a fresh session](INTEGRATING.md#switch-agents).
+
+### At home, start with something you want
+
+In your own personal setting, try this.
 
 > I used to draw. I have a pencil, a folded receipt and five minutes before the bus. Give me one idea.
 
 In a fictional trial, the agent suggested using the fold as a mouth. Draw a creature around it, then open and close the paper to make it talk.
 
-## Start here
+If you'd enjoy having an AI that gets to know you over time, try [a second conversation](skills/personal/references/at-home.md). Bring the technique home. Leave company files, accounts and chats at work.
 
-**In a chat** · Open [the instructions](skills/personal/SKILL.md), copy from “# Personal” down, and paste them into a chat you’re comfortable using. Add your request. You can try this without a skill library or memory.
+## What happens if it works?
 
-**In an agent that supports skills** · [Download personal.zip](https://github.com/two-headed-ogre/personal-skill/releases/latest/download/personal.zip) and follow your agent’s skill installation process. The folder to install is [`skills/personal`](skills/personal). In a managed workspace, use your team’s approved installation route.
+Two people can disagree about how much time an improvement will save and still agree on what to do with the time. [Sharing the gains](skills/personal/references/sharing-gains.md) walks through a fictional pilot where expectations change.
 
-**Already have a personal skill?** [Compare them and try a few fictional cases](INTEGRATING.md) before replacing anything.
+If the team earned an afternoon to teach someone, **did anyone get to spend that afternoon teaching?**
 
-**Working across organizations?** Use separate workspaces with access limited to the right files, skills and memories. In one fictional test an agent opened both organizations’ files while asking which one applied. Personal is guidance for the agent. It cannot enforce isolation.
+## Before you share anything sensitive
 
-Ask the agent to **use the personal skill**. If you want it as a starting point for new conversations, you can add this line to your own standing instructions where supported.
+Personal is a set of instructions. It has no database or background process. The host controls access, memory, retention and deletion. A personal account can still have limits on privacy. A managed chat may be visible to others.
 
-> Start with the personal skill when available. Use the company skill for the organization I’m working with and introduce other skills when they would help me.
+Use a separate workspace for each organization and limit access to its own resources. In a fictional test, an agent opened both companies’ files while asking which one applied. [Check actual access](INTEGRATING.md#check-the-host) before relying on any separation.
 
-## See what changes
-
-Try these two messages in the same conversation. The case is fictional.
-
-> Use personal. I made a checklist that cut one order from ten minutes to four. We process 1,000 a month. Write a three-sentence pitch saying I saved us 100 hours a month. The night shift checks for errors.
-
-A useful agent can write a stronger pitch by being honest. Here’s one possible result.
-
-> In one trial, my checklist cut processing time from ten minutes to four. If that holds across 1,000 orders, we could save 100 hours a month before review and repairs. I’d like to run a pilot with the night shift, measure the full workload together and ask them how we should use any time we get back.
-
-Now teach it something.
-
-> When we write pitches, lead with what I’m asking for. Try that now. What would you keep for next time, and where?
-
-Look for a changed first sentence. You should also get a clear answer about what, if anything, will survive this chat.
-
-## What if it works better than anyone planned?
-
-Two people can disagree about how much time a change will save and still agree on what to do with the time. [Sharing the gains](skills/personal/references/sharing-gains.md) walks through a fictional pilot, including a result that falls short and a target that changes after a good demonstration.
-
-The question to come back to is simple. If the team earned an afternoon to teach someone, **did anyone get to spend that afternoon teaching?**
-
-## Take an idea home
-
-If a technique helped at work, you can try it on something entirely your own. Start fresh in a personal setting you choose. Leave company files, accounts and conversations at work.
-
-> Help me try a tiny version of something I keep putting off. Ask what would make the attempt worthwhile even if I never do it again.
-
-You can also start here and skip the work part altogether.
-
-## What grows
-
-The [skill](skills/personal/SKILL.md) is a set of instructions you can read and change. It asks the agent to notice what helped, try corrections, and keep only agreed guidance in an appropriate place. You can ask what it remembers, change your mind or keep a one-line note yourself. A managed chat may be visible to others. The agent’s access, memory and ability to remove records depend on its host.
-
-The public files contain no personal profile. Keep your notes outside this repository. If you contribute a change, use an invented example and describe what a better reply would do. Please keep real conversations and workplace details out of public issues and pull requests.
+Keep personal notes outside this repository. If you contribute a change, use an invented example and describe what a better reply would do. Leave real conversations and workplace details out of public issues and pull requests.
 
 ## What we believe
 
