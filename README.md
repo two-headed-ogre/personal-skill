@@ -10,9 +10,11 @@ In a fictional trial, the agent suggested using the fold as a mouth. Draw a crea
 
 ## Start here
 
-**In a chat** · Open [the instructions](skills/personal/SKILL.md), copy from “# Personal” down, and paste them into a chat you’re comfortable using. Add your request. This works as a way to try the instructions even if the chat has no skill library or memory.
+**In a chat** · Open [the instructions](skills/personal/SKILL.md), copy from “# Personal” down, and paste them into a chat you’re comfortable using. Add your request. You can try this without a skill library or memory.
 
-**In an agent that supports skills** · [Download personal.zip](https://github.com/two-headed-ogre/personal-skill/releases/latest/download/personal.zip) and follow your agent’s skill installation process. The folder to install is [`skills/personal`](skills/personal). If you already have a skill named `personal`, compare them before replacing anything. In a managed workspace, use your team’s approved installation route.
+**In an agent that supports skills** · [Download personal.zip](https://github.com/two-headed-ogre/personal-skill/releases/latest/download/personal.zip) and follow your agent’s skill installation process. The folder to install is [`skills/personal`](skills/personal). In a managed workspace, use your team’s approved installation route.
+
+**Already have a personal skill?** [Compare them and try a few fictional cases](INTEGRATING.md) before replacing anything.
 
 Ask the agent to **use the personal skill**. If you want it as a starting point for new conversations, you can add this line to your own standing instructions where supported.
 
@@ -33,6 +35,12 @@ Now teach it something.
 > When we write pitches, lead with what I’m asking for. Try that now. What would you keep for next time, and where?
 
 Look for a changed first sentence. You should also get a clear answer about what, if anything, will survive this chat.
+
+## What if it works better than anyone planned?
+
+Two people can disagree about how much time a change will save and still agree on what to do with the time. [Sharing the gains](skills/personal/references/sharing-gains.md) walks through a fictional pilot, including a result that falls short and a target that changes after a good demonstration.
+
+The question to come back to is simple. If the team earned an afternoon to teach someone, **did anyone get to spend that afternoon teaching?**
 
 ## Take an idea home
 
