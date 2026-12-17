@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal"
+  short_description: "Find your skills and shape how your agent helps you"
+  default_prompt: "Use $personal to help me start with one thing I would like to make easier or more enjoyable."
